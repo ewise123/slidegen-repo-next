@@ -7,7 +7,7 @@ optionally write that JSON into the slide Notes.
 Usage:
   python tooling/suggest_slide_json.py input.pptx --out catalog.json
   python tooling/suggest_slide_json.py input.pptx --stdout
-  python tooling/suggest_slide_json.py input.pptx --write-notes --backup
+  python tooling/suggest_slide_json.py input.pptx --write_notes --backup
 
 Notes:
 - Reads existing JSON from Notes if present (keeps as 'existing_meta').
@@ -21,8 +21,8 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from pptx import Presentation
-from pptx.enum.shapes import MSO_SHAPE_TYPE, MSO_AUTO_SHAPE_TYPE
+from pptx import Presentation  # type: ignore[import]
+from pptx.enum.shapes import MSO_SHAPE_TYPE, MSO_AUTO_SHAPE_TYPE  # type: ignore[import]
 
 JSON_START_RE = re.compile(r'^\s*\{', re.DOTALL)
 
@@ -127,27 +127,42 @@ def detect_charts(slide):
             count += 1
     return count
 
+def _has(ast_name: str) -> bool:
+    # Safely check if an enum member exists on this install
+    return hasattr(MSO_AUTO_SHAPE_TYPE, ast_name)
+
+def _get(ast_name: str):
+    return getattr(MSO_AUTO_SHAPE_TYPE, ast_name, None)
+
 def detect_autoshapes(slide):
-    """Return a dict of interesting autoshape counts (e.g., chevron, arrow)."""
-    counts = {}
+    """Return a dict of interesting autoshape counts (e.g., chevron, arrow, rect, circle)."""
+    counts = {"chevron": 0, "arrow": 0, "rect": 0, "circle": 0}
     for shp in slide.shapes:
-        if shp.shape_type == MSO_SHAPE_TYPE.AUTO_SHAPE:
-            try:
-                ast = shp.auto_shape_type
-            except Exception:
-                ast = None
-            if ast is None:
-                continue
-            # Track a few common diagram primitives
-            if ast == MSO_AUTO_SHAPE_TYPE.CHEVRON:
-                counts["chevron"] = counts.get("chevron", 0) + 1
-            elif ast in (MSO_AUTO_SHAPE_TYPE.RIGHT_ARROW, MSO_AUTO_SHAPE_TYPE.BENT_ARROW,
-                         MSO_AUTO_SHAPE_TYPE.BLOCK_ARC, MSO_AUTO_SHAPE_TYPE.CURVED_RIGHT_ARROW):
-                counts["arrow"] = counts.get("arrow", 0) + 1
-            elif ast in (MSO_AUTO_SHAPE_TYPE.ROUNDED_RECTANGLE, MSO_AUTO_SHAPE_TYPE.RECTANGLE):
-                counts["rect"] = counts.get("rect", 0) + 1
-            elif ast in (MSO_AUTO_SHAPE_TYPE.DONUT, MSO_AUTO_SHAPE_TYPE.CIRCLE):
-                counts["circle"] = counts.get("circle", 0) + 1
+        if shp.shape_type != MSO_SHAPE_TYPE.AUTO_SHAPE:
+            continue
+        try:
+            ast = shp.auto_shape_type
+        except Exception:
+            continue
+
+        # chevrons
+        if _has("CHEVRON") and ast == _get("CHEVRON"):
+            counts["chevron"] += 1
+
+        # arrows (include a few common types if available)
+        arrow_names = ["RIGHT_ARROW", "BENT_ARROW", "CURVED_RIGHT_ARROW", "LEFT_RIGHT_ARROW", "QUAD_ARROW"]
+        if any(_has(n) and ast == _get(n) for n in arrow_names):
+            counts["arrow"] += 1
+
+        # rectangles / rounded rectangles
+        rect_names = ["RECTANGLE", "ROUNDED_RECTANGLE"]
+        if any(_has(n) and ast == _get(n) for n in rect_names):
+            counts["rect"] += 1
+
+        # circles: python-pptx uses OVAL (no CIRCLE member in many versions)
+        if (_has("OVAL") and ast == _get("OVAL")) or (_has("DONUT") and ast == _get("DONUT")):
+            counts["circle"] += 1
+
     return counts
 
 def infer_tags(tables, images, charts, autoshapes) -> List[str]:
@@ -245,7 +260,7 @@ def main():
     ap.add_argument("pptx", help="Path to input .pptx")
     ap.add_argument("--out", help="Path to write combined JSON catalog")
     ap.add_argument("--stdout", action="store_true", help="Print JSON to stdout")
-    ap.add_argument("--write-notes", action="store_true", help="Write suggested JSON back into slide Notes")
+    ap.add_argument("--write_notes", dest="write_notes", action="store_true", help="Write suggested JSON back into slide Notes")
     ap.add_argument("--backup", action="store_true", help="When writing notes, save a .bak copy of the PPTX first")
     args = ap.parse_args()
 
@@ -259,10 +274,10 @@ def main():
     for idx, slide in enumerate(prs.slides, start=1):
         meta = serialize_slide(slide, idx)
         results.append(meta)
-        if args.write-notes:
+        if args.write_notes:
             write_notes_json(slide, meta)
 
-    if args.write-notes:
+    if args.write_notes:
         if args.backup:
             backup = pptx_path.with_suffix(".bak.pptx")
             backup.write_bytes(pptx_path.read_bytes())
