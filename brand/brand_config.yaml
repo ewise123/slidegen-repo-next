@@ -1,0 +1,37 @@
+# brand/brand_config.yaml
+brand_version: "2025.1"
+
+fonts:
+  heading: "Arial Bold"
+  body: "Arial"
+
+colors:
+  primary: "#0D3B66"
+  secondary: "#FAA307"
+  accent1: "#EE964B"
+  accent2: "#7CB518"
+  neutral_dark: "#333333"
+  neutral_light: "#F5F5F5"
+
+layout:
+  margin_top_in: 0.4
+  margin_bottom_in: 0.4
+  margin_left_in: 0.6
+  margin_right_in: 0.6
+  grid_cols: 12
+  gutter_in: 0.1
+
+chart_palette:
+  - "#0D3B66"
+  - "#FAA307"
+  - "#7CB518"
+  - "#DC2F02"
+  - "#8D99AE"
+
+logo_path: "brand/logo/primary.png"   # optional, can be added later
+
+guidelines:
+  max_words_per_bullet: 12
+  max_bullets_per_slide: 6
+  title_case_required: true
+  avoid_phrases: ["ASAP", "TBD", "???"]
