@@ -2,16 +2,20 @@
 brand_version: "2025.1"
 
 fonts:
-  heading: "Arial Bold"
-  body: "Arial"
+  heading: "Avenir Next LT Pro"
+  body: "Avenir Next LT Pro"
 
 colors:
-  primary: "#0D3B66"
-  secondary: "#FAA307"
-  accent1: "#EE964B"
-  accent2: "#7CB518"
-  neutral_dark: "#333333"
-  neutral_light: "#F5F5F5"
+  primary: "#003399"
+  primary2: "#8CA3B2"
+  primary3: "#000000"
+  primary4: "FFFFFF"
+  secondary1: "#0A7CC1"
+  secondary2: "#0088A1"
+  secondary3: "336179"
+  secondary4: "#186037"
+  secondary5: "1D9A19"
+  accent: "DE4702"
 
 layout:
   margin_top_in: 0.4
@@ -22,16 +26,14 @@ layout:
   gutter_in: 0.1
 
 chart_palette:
-  - "#0D3B66"
-  - "#FAA307"
-  - "#7CB518"
-  - "#DC2F02"
-  - "#8D99AE"
+  - "#003399"
+  - "#0A7CC1"
+  - "#0088A1"
+  - "#336179"
+  - "#186037"
 
 logo_path: "brand/logo/primary.png"   # optional, can be added later
 
 guidelines:
-  max_words_per_bullet: 12
-  max_bullets_per_slide: 6
   title_case_required: true
   avoid_phrases: ["ASAP", "TBD", "???"]

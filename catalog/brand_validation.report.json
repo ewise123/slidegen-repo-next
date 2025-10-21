@@ -1,0 +1,268 @@
+{
+  "errors": [
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 1,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 2,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 3,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 4,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 7,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 8,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 11,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 12,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 1,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 2,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 3,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    },
+    {
+      "level": "error",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 4,
+      "code": "missing_notes_json",
+      "msg": "No JSON in Notes"
+    }
+  ],
+  "warnings": [
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "ZoneTexte 17"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "ZoneTexte 18"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "ZoneTexte 19"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "ZoneTexte 20"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_2"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_1"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_3"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_4"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_4"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_1_body"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_2_body"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_3_body"
+    },
+    {
+      "level": "warn",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "font_off_brand",
+      "msg": "Run font 'Avenir Next LT Pro' not in ['Arial', 'Arial Bold']",
+      "shape": "stage_4_body"
+    }
+  ],
+  "infos": [
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 5,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 6,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 9,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 10,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 13,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 14,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 15,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 5,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "Title 2"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 5,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "Text Placeholder 3"
+    }
+  ]
+}
