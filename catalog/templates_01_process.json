@@ -1,0 +1,146 @@
+{
+  "templates": [
+    {
+      "slide_number": 1,
+      "template_id": "template_process_flow_s1_v1",
+      "tags": [
+        "process",
+        "flow"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        }
+      ],
+      "constraints": {
+        "max_words_per_bullet": 8
+      },
+      "description": "Auto-generated skeleton. Review and refine."
+    },
+    {
+      "slide_number": 2,
+      "template_id": "template_s2_v1",
+      "tags": [
+        "core"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "body",
+          "type": "bullets",
+          "max_items": 6
+        }
+      ],
+      "constraints": {
+        "max_words_per_bullet": 8
+      },
+      "description": "Auto-generated skeleton. Review and refine."
+    },
+    {
+      "slide_number": 3,
+      "template_id": "template_process_flow_s3_v1",
+      "tags": [
+        "process",
+        "flow"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        }
+      ],
+      "constraints": {
+        "max_words_per_bullet": 8
+      },
+      "description": "Auto-generated skeleton. Review and refine."
+    },
+    {
+      "slide_number": 4,
+      "template_id": "template_s4_v1",
+      "tags": [
+        "core"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "body",
+          "type": "bullets",
+          "max_items": 6
+        }
+      ],
+      "constraints": {
+        "max_words_per_bullet": 8
+      },
+      "description": "Auto-generated skeleton. Review and refine."
+    },
+    {
+      "slide_number": 5,
+      "template_id": "template_s5_v1",
+      "tags": [
+        "core"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "body",
+          "type": "bullets",
+          "max_items": 6
+        }
+      ],
+      "constraints": {
+        "max_words_per_bullet": 8
+      },
+      "description": "Auto-generated skeleton. Review and refine."
+    },
+    {
+      "slide_number": 6,
+      "template_id": "template_process_flow_s6_v1",
+      "tags": [
+        "process",
+        "flow"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "body",
+          "type": "bullets",
+          "max_items": 6
+        }
+      ],
+      "constraints": {
+        "max_words_per_bullet": 8
+      },
+      "description": "Auto-generated skeleton. Review and refine."
+    },
+    {
+      "slide_number": 7,
+      "template_id": "template_s7_v1",
+      "tags": [
+        "core"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        }
+      ],
+      "constraints": {
+        "max_words_per_bullet": 8
+      },
+      "description": "Auto-generated skeleton. Review and refine."
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "generated": "2025-10-21 14:33:14",
+  "templates": [
+    {
+      "template_id": "proc_linear_4stage_v1",
+      "source_deck": "templates/01_process_diagrams.pptx",
+      "slide_index": 5,
+      "tags": [
+        "process",
+        "linear",
+        "steps",
+        "workflow",
+        "timeline"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "stage_1",
+          "type": "text"
+        },
+        {
+          "name": "stage_2",
+          "type": "text"
+        },
+        {
+          "name": "stage_3",
+          "type": "text"
+        },
+        {
+          "name": "stage_4",
+          "type": "text"
+        },
+        {
+          "name": "stage_1_body",
+          "type": "text"
+        },
+        {
+          "name": "stage_2_body",
+          "type": "text"
+        },
+        {
+          "name": "stage_3_body",
+          "type": "text"
+        },
+        {
+          "name": "stage_4_body",
+          "type": "text"
+        }
+      ],
+      "constraints": {},
+      "description": "Four-stage diagonal process flow with numbered boxes",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    },
+    {
+      "template_id": "proc_value_stream_v1",
+      "source_deck": "templates/01_process_diagrams.pptx",
+      "slide_index": 6,
+      "tags": [
+        "process",
+        "value-stream",
+        "flowchart",
+        "operations"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "process_step_1",
+          "type": "text"
+        },
+        {
+          "name": "process_step_2",
+          "type": "text"
+        },
+        {
+          "name": "process_step_3",
+          "type": "text"
+        },
+        {
+          "name": "output",
+          "type": "text"
+        },
+        {
+          "name": "process_step_1_body",
+          "type": "text"
+        },
+        {
+          "name": "process_step_2_body",
+          "type": "text"
+        },
+        {
+          "name": "process_step_3_body",
+          "type": "text"
+        },
+        {
+          "name": "output_body",
+          "type": "text"
+        }
+      ],
+      "constraints": {},
+      "description": "Simplified value-stream map showing three process blocks and output",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    },
+    {
+      "template_id": "proc_chevron_cols_4_v1",
+      "source_deck": "templates/01_process_diagrams.pptx",
+      "slide_index": 9,
+      "tags": [
+        "process",
+        "chevron",
+        "columns",
+        "categories",
+        "4-col"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "col_1_label",
+          "type": "text"
+        },
+        {
+          "name": "col_1_items",
+          "type": "bullets",
+          "max_items": 4
+        },
+        {
+          "name": "col_2_label",
+          "type": "text"
+        },
+        {
+          "name": "col_2_items",
+          "type": "bullets",
+          "max_items": 4
+        },
+        {
+          "name": "col_3_label",
+          "type": "text"
+        },
+        {
+          "name": "col_3_items",
+          "type": "bullets",
+          "max_items": 4
+        },
+        {
+          "name": "col_4_label",
+          "type": "text"
+        },
+        {
+          "name": "col_4_items",
+          "type": "bullets",
+          "max_items": 4
+        }
+      ],
+      "constraints": {},
+      "description": "Four column chevrons; use for categories or sequential steps.",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    },
+    {
+      "template_id": "proc_chevron_cols_5_v1",
+      "source_deck": "templates/01_process_diagrams.pptx",
+      "slide_index": 10,
+      "tags": [
+        "process",
+        "chevron",
+        "columns",
+        "categories",
+        "5-col"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "col_1_label",
+          "type": "text"
+        },
+        {
+          "name": "col_1_items",
+          "type": "bullets",
+          "max_items": 4
+        },
+        {
+          "name": "col_2_label",
+          "type": "text"
+        },
+        {
+          "name": "col_2_items",
+          "type": "bullets",
+          "max_items": 4
+        },
+        {
+          "name": "col_3_label",
+          "type": "text"
+        },
+        {
+          "name": "col_3_items",
+          "type": "bullets",
+          "max_items": 4
+        },
+        {
+          "name": "col_4_label",
+          "type": "text"
+        },
+        {
+          "name": "col_4_items",
+          "type": "bullets",
+          "max_items": 4
+        },
+        {
+          "name": "col_5_label",
+          "type": "text"
+        },
+        {
+          "name": "col_5_items",
+          "type": "bullets",
+          "max_items": 4
+        }
+      ],
+      "constraints": {},
+      "description": "Five column chevrons; category splitter or 5-phase flow.",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    },
+    {
+      "template_id": "proc_chevron_rows_4_v1",
+      "source_deck": "templates/01_process_diagrams.pptx",
+      "slide_index": 13,
+      "tags": [
+        "process",
+        "chevron",
+        "rows",
+        "categories",
+        "4-row"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "row_1_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_1_items",
+          "type": "bullets",
+          "max_items": 3
+        },
+        {
+          "name": "row_2_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_2_items",
+          "type": "bullets",
+          "max_items": 3
+        },
+        {
+          "name": "row_3_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_3_items",
+          "type": "bullets",
+          "max_items": 3
+        },
+        {
+          "name": "row_4_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_4_items",
+          "type": "bullets",
+          "max_items": 3
+        }
+      ],
+      "constraints": {},
+      "description": "Four rows\u2014compact categories or workstreams.",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    },
+    {
+      "template_id": "proc_chevron_rows_5_v1",
+      "source_deck": "templates/01_process_diagrams.pptx",
+      "slide_index": 14,
+      "tags": [
+        "process",
+        "chevron",
+        "rows",
+        "categories",
+        "5-row"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "row_1_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_1_items",
+          "type": "bullets",
+          "max_items": 3
+        },
+        {
+          "name": "row_2_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_2_items",
+          "type": "bullets",
+          "max_items": 3
+        },
+        {
+          "name": "row_3_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_3_items",
+          "type": "bullets",
+          "max_items": 3
+        },
+        {
+          "name": "row_4_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_4_items",
+          "type": "bullets",
+          "max_items": 3
+        },
+        {
+          "name": "row_5_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_5_items",
+          "type": "bullets",
+          "max_items": 3
+        }
+      ],
+      "constraints": {},
+      "description": "Five rows\u2014use short labels; tight vertical spacing.",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    },
+    {
+      "template_id": "proc_chevron_rows_6_v1",
+      "source_deck": "templates/01_process_diagrams.pptx",
+      "slide_index": 15,
+      "tags": [
+        "process",
+        "chevron",
+        "rows",
+        "categories",
+        "6-row"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "row_1_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_1_items",
+          "type": "bullets",
+          "max_items": 2
+        },
+        {
+          "name": "row_2_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_2_items",
+          "type": "bullets",
+          "max_items": 2
+        },
+        {
+          "name": "row_3_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_3_items",
+          "type": "bullets",
+          "max_items": 2
+        },
+        {
+          "name": "row_4_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_4_items",
+          "type": "bullets",
+          "max_items": 2
+        },
+        {
+          "name": "row_5_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_5_items",
+          "type": "bullets",
+          "max_items": 2
+        },
+        {
+          "name": "row_6_icon",
+          "type": "text"
+        },
+        {
+          "name": "row_6_items",
+          "type": "bullets",
+          "max_items": 2
+        }
+      ],
+      "constraints": {},
+      "description": "Six rows\u2014very concise bullets.",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    },
+    {
+      "template_id": "core_comparison_table_v1",
+      "source_deck": "templates/Master_Template_Deck.pptx",
+      "slide_index": 5,
+      "tags": [
+        "table",
+        "comparison",
+        "before-after",
+        "options",
+        "evaluation"
+      ],
+      "content_slots": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "subtitle",
+          "type": "text"
+        },
+        {
+          "name": "table",
+          "type": "table",
+          "columns": [
+            "Criteria",
+            "Option A",
+            "Option B"
+          ],
+          "max_rows": 10
+        }
+      ],
+      "constraints": {
+        "max_words_per_cell": 8
+      },
+      "description": "3-column comparison table for options or before/after analysis",
+      "brand_version": null,
+      "updated": "2025-10-21"
+    }
+  ]
+}
