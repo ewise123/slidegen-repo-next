@@ -2,50 +2,8 @@
   "errors": [
     {
       "level": "error",
-      "deck": "01_process_diagrams.pptx",
-      "slide": 1,
-      "code": "missing_notes_json",
-      "msg": "No JSON in Notes"
-    },
-    {
-      "level": "error",
-      "deck": "01_process_diagrams.pptx",
-      "slide": 7,
-      "code": "missing_notes_json",
-      "msg": "No JSON in Notes"
-    },
-    {
-      "level": "error",
-      "deck": "01_process_diagrams.pptx",
-      "slide": 8,
-      "code": "missing_notes_json",
-      "msg": "No JSON in Notes"
-    },
-    {
-      "level": "error",
       "deck": "Master_Template_Deck.pptx",
-      "slide": 1,
-      "code": "missing_notes_json",
-      "msg": "No JSON in Notes"
-    },
-    {
-      "level": "error",
-      "deck": "Master_Template_Deck.pptx",
-      "slide": 2,
-      "code": "missing_notes_json",
-      "msg": "No JSON in Notes"
-    },
-    {
-      "level": "error",
-      "deck": "Master_Template_Deck.pptx",
-      "slide": 3,
-      "code": "missing_notes_json",
-      "msg": "No JSON in Notes"
-    },
-    {
-      "level": "error",
-      "deck": "Master_Template_Deck.pptx",
-      "slide": 4,
+      "slide": 5,
       "code": "missing_notes_json",
       "msg": "No JSON in Notes"
     }
@@ -61,6 +19,14 @@
     }
   ],
   "infos": [
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 1,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
     {
       "level": "info",
       "deck": "01_process_diagrams.pptx",
@@ -143,6 +109,22 @@
     {
       "level": "info",
       "deck": "01_process_diagrams.pptx",
+      "slide": 7,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
+      "slide": 8,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "01_process_diagrams.pptx",
       "slide": 9,
       "code": "margin_violation",
       "msg": "Shape exceeds configured margins",
@@ -199,18 +181,66 @@
     {
       "level": "info",
       "deck": "Master_Template_Deck.pptx",
-      "slide": 5,
+      "slide": 2,
       "code": "margin_violation",
       "msg": "Shape exceeds configured margins",
-      "shape": "Title 2"
+      "shape": "title"
     },
     {
       "level": "info",
       "deck": "Master_Template_Deck.pptx",
-      "slide": 5,
+      "slide": 3,
       "code": "margin_violation",
       "msg": "Shape exceeds configured margins",
-      "shape": "Text Placeholder 3"
+      "shape": "body"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 3,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 3,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "sub_title"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 4,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "body1"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 4,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "body2"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 4,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "title"
+    },
+    {
+      "level": "info",
+      "deck": "Master_Template_Deck.pptx",
+      "slide": 4,
+      "code": "margin_violation",
+      "msg": "Shape exceeds configured margins",
+      "shape": "sub_title"
     }
   ]
 }
