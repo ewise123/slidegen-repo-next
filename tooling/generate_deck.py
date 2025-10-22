@@ -6,7 +6,7 @@ MVP generator: parse a structured outline and produce a branded .pptx.
 Layer 1 (this file):
 - Parse outline text (your SCQA/pyramid format)
 - Choose a template per slide (heuristics + tags, fallback to baseline)
-- Build a new deck using brand/company_theme.potx
+- Build a new deck using brand/company_theme.pptx
 - For each slide: add Title + Content and populate bullets
 - Write result to /examples/generated_<slug>.pptx
 
@@ -28,7 +28,7 @@ from pptx.enum.shapes import PP_PLACEHOLDER
 from pptx.util import Inches, Pt
 
 ROOT = Path(__file__).resolve().parent.parent
-BRAND_THEME = ROOT / "brand" / "company_theme.potx"
+BRAND_THEME = ROOT / "brand" / "company_theme.pptx"
 MASTER_BASE = ROOT / "templates" / "Master_Template_Deck.pptx"
 CATALOG_JSON = ROOT / "catalog" / "templates.catalog.json"
 EXAMPLES_DIR = ROOT / "examples"
@@ -151,8 +151,9 @@ def clear_all_slides(prs: Presentation):
 
 def load_base_presentation(path: Path) -> Tuple[Presentation, Callable[[], None]]:
     """
-    Load a template or presentation file, coping with .potx themes by copying to a temp pptx.
-    Returns the presentation instance and a cleanup callback.
+    Load a template or presentation file. If the input is a .potx theme, copy it to a
+    temporary .pptx so python-pptx can open it. Returns the presentation instance and a
+    cleanup callback.
     """
     cleanup: Callable[[], None] = lambda: None
     if path.suffix.lower() == ".potx":
