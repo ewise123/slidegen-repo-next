@@ -6,13 +6,7 @@
       "template_id": "proc_linear_4stage_v1",
       "source_deck": "templates/01_process_diagrams.pptx",
       "slide_index": 5,
-      "tags": [
-        "process",
-        "linear",
-        "steps",
-        "workflow",
-        "timeline"
-      ],
+      "tags": ["process", "linear", "steps", "workflow", "timeline"],
       "content_slots": [
         {
           "name": "title",
@@ -60,12 +54,7 @@
       "template_id": "proc_value_stream_v1",
       "source_deck": "templates/01_process_diagrams.pptx",
       "slide_index": 6,
-      "tags": [
-        "process",
-        "value-stream",
-        "flowchart",
-        "operations"
-      ],
+      "tags": ["process", "value-stream", "flowchart", "operations"],
       "content_slots": [
         {
           "name": "title",
@@ -113,13 +102,7 @@
       "template_id": "proc_chevron_cols_4_v1",
       "source_deck": "templates/01_process_diagrams.pptx",
       "slide_index": 9,
-      "tags": [
-        "process",
-        "chevron",
-        "columns",
-        "categories",
-        "4-col"
-      ],
+      "tags": ["process", "chevron", "columns", "categories", "4-col"],
       "content_slots": [
         {
           "name": "title",
@@ -171,13 +154,7 @@
       "template_id": "proc_chevron_cols_5_v1",
       "source_deck": "templates/01_process_diagrams.pptx",
       "slide_index": 10,
-      "tags": [
-        "process",
-        "chevron",
-        "columns",
-        "categories",
-        "5-col"
-      ],
+      "tags": ["process", "chevron", "columns", "categories", "5-col"],
       "content_slots": [
         {
           "name": "title",
@@ -238,13 +215,7 @@
       "template_id": "proc_chevron_rows_4_v1",
       "source_deck": "templates/01_process_diagrams.pptx",
       "slide_index": 13,
-      "tags": [
-        "process",
-        "chevron",
-        "rows",
-        "categories",
-        "4-row"
-      ],
+      "tags": ["process", "chevron", "rows", "categories", "4-row"],
       "content_slots": [
         {
           "name": "title",
@@ -296,13 +267,7 @@
       "template_id": "proc_chevron_rows_5_v1",
       "source_deck": "templates/01_process_diagrams.pptx",
       "slide_index": 14,
-      "tags": [
-        "process",
-        "chevron",
-        "rows",
-        "categories",
-        "5-row"
-      ],
+      "tags": ["process", "chevron", "rows", "categories", "5-row"],
       "content_slots": [
         {
           "name": "title",
@@ -363,13 +328,7 @@
       "template_id": "proc_chevron_rows_6_v1",
       "source_deck": "templates/01_process_diagrams.pptx",
       "slide_index": 15,
-      "tags": [
-        "process",
-        "chevron",
-        "rows",
-        "categories",
-        "6-row"
-      ],
+      "tags": ["process", "chevron", "rows", "categories", "6-row"],
       "content_slots": [
         {
           "name": "title",
@@ -439,13 +398,7 @@
       "template_id": "core_comparison_table_v1",
       "source_deck": "templates/Master_Template_Deck.pptx",
       "slide_index": 5,
-      "tags": [
-        "table",
-        "comparison",
-        "before-after",
-        "options",
-        "evaluation"
-      ],
+      "tags": ["table", "comparison", "before-after", "options", "evaluation"],
       "content_slots": [
         {
           "name": "title",
@@ -458,11 +411,7 @@
         {
           "name": "table",
           "type": "table",
-          "columns": [
-            "Criteria",
-            "Option A",
-            "Option B"
-          ],
+          "columns": ["Criteria", "Option A", "Option B"],
           "max_rows": 10
         }
       ],

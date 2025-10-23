@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+
+# Python bytecode caches
+__pycache__/
+
+# Binary presentation assets
+*.pptx
+*.potx
+*.pptm
+
+# Generated catalog previews or images (if any)
+catalog/**/*.png
+catalog/**/*.jpg
