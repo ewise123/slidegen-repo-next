@@ -1,0 +1,43 @@
+{
+  "deckId": "sampledeck",
+  "slides": [
+    {
+      "slideId": "sampledeck-000",
+      "title": "Executive Summary",
+      "bullets": [
+        "Project is on track with key milestones met",
+        "Customer sentiment improved quarter over quarter",
+        "Next phase focuses on scaling pilot learnings"
+      ],
+      "layoutInstructions": "Two-column layout with KPI chart on right",
+      "visualHints": [
+        "Line chart of monthly active users",
+        "Iconography highlighting customer satisfaction"
+      ],
+      "speakerNotes": "Reinforce that the initiative is delivering results and set expectations for phase two.",
+      "tags": [
+        { "tag": "summary", "source": "user" },
+        { "tag": "update", "source": "system" }
+      ]
+    },
+    {
+      "slideId": "sampledeck-001",
+      "title": "Pilot Outcomes",
+      "bullets": [
+        "Completed 12-week pilot across three regions",
+        "Achieved 18% increase in conversion",
+        "Identified scalable playbooks for rollout"
+      ],
+      "layoutInstructions": "Left column text, right column image placeholder",
+      "visualHints": [
+        "Before/after comparison graphic",
+        "Icon for growth arrow"
+      ],
+      "speakerNotes": "Highlight key metrics and emphasize replicability.",
+      "tags": [
+        { "tag": "results", "source": "user" },
+        { "tag": "pilot", "source": "user" }
+      ]
+    }
+  ]
+}

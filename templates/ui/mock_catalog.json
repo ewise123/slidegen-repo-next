@@ -1,0 +1,21 @@
+{
+  "tags": [
+    { "tag": "summary", "aliases": ["overview", "exec summary"] },
+    { "tag": "pilot", "aliases": ["experiment", "trial"] },
+    { "tag": "results", "aliases": ["outcomes", "impact"] }
+  ],
+  "library": [
+    {
+      "assetId": "tmpl-101",
+      "name": "Two Column KPI Layout",
+      "thumbnail": "/assets/two-column-kpi.png",
+      "categories": ["summary", "metrics"]
+    },
+    {
+      "assetId": "tmpl-205",
+      "name": "Before/After Comparison",
+      "thumbnail": "/assets/before-after.png",
+      "categories": ["results", "pilot"]
+    }
+  ]
+}
